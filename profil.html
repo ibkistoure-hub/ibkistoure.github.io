@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Ibrahim-portfolio</title>
+</head>
+<body class="profil-page">
+    <header>
+        <div class="interface">
+            <div class="logo"><a href="accueil.html">Ibrahim Touré</a></div>    
+            <nav class="Menu">
+                <ul>
+                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li class="deroulant"><!--menu pour choisir mon projet-->
+                        <a href="#" onclick="return false;">entreprises</a>
+                        <ul class="sous-menu"><!--Liste de mes projets-->
+                            <li><a href="#">Région Bretagne</a></li>
+                            <li><a href="entreprise.html">Orange</a></li>
+                        </ul>
+                    </li>
+                    <li class="deroulant"><!--menu pour choisir mon projet-->
+                        <a href="#" onclick="return false;">Projets</a>
+                        <ul class="sous-menu"><!--Liste de mes projets-->
+                            <li><a href="#">Projet E5</a></li>
+                            <li><a href="#">Projet E6</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#veille">Veille</a></li>
+                </ul>
+            </nav>
+            <div class="contact">
+                <a href="contact.html" class="button">
+                    <button>Contact</button>
+                </a>
+            </div>
+        </div>
+    </header>
+    <section class="page">
+        <div class="haut-page">
+            <div class="img-page">
+                <img src="img/image-cv.PNG" alt="mon image-cv">
+            </div>
+            <div class="titre-page">
+                <h1>Profil</h1>
+                <div class="trait"></div>
+                <p>Mon parcours | Mes competences | Mes objectifs</p>
+            </div>
+            <div class="apropos-page">
+                <div class="haut-apropos">
+                    <h1><span>I</span>brahim <span>T</span>ouré</h1>
+                    <p><i class='bx bx-user'> </i>Alternant technicien soutien de proximité</p>
+                    <p><i class='bx bxs-graduation' ></i> BTS SIO</p>
+                </div>
+                <div class="bas-apropos">
+                    <h2><i class='bx bxs-user-rectangle'></i> À propos de moi</h2>
+                    <p>Passionné par l'informatique et particulièrement par le support utilisateur, <br> les réseaux et l'administrateur des sytèmes. <br>Je développe mes compétence à travers ma formation et mes expériences professionnelles.</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="bas-page">
+            <div class="gauche-bas-page">
+                <div class="titre">
+                    <h3><i class='bx bx-run'></i>Mon parcours</h3>
+                </div>
+                <div class="sujet">
+                    <i class='bx bx-file'></i>
+                    <div class="sous-sujet">
+                        <h4> Bac professionnel CIEL</h4>
+                        <p>cybersécurité, informatique et Réseaux, Électronique</p>
+                        <strong>Lycée CHARLES TILLON & CMA de BRUZ</strong>
+                        <p class="annee">2023-2026</p>
+                    </div>
+                </div>
+                <div class="sujet">
+                    <i class='bx bxs-graduation'></i>
+                    <div class="sous-sujet">
+                        <h4> BTS SIO</h4>
+                        <p>Services informatique aux organisations</p>
+                        <p class="annee">2026-2028</p>
+                    </div>
+                </div>
+                
+                <div class="sujet">
+                    <i class='bx bxs-business'></i>
+                    <div class="sous-sujet">
+                        <h4> Alternance</h4>
+                        <p>Technicien Assistant Informatique <strong>| REGION BRETAGNE</strong></p>
+                        <p class="annee">2025-2026</p>
+                        <p>Technicien Soutien de proximité <strong>| ORANGE</strong></p>
+                        <p class="annee">2026-2028</p>
+                    </div>
+                </div>
+                
+
+            </div>
+            <div class="droit-bas-page">
+                <div class="box">
+                    <div class="titre">
+                        <h3><i class='bx bxs-cog' ></i> Mes compétences</h3> 
+                    </div>
+                    <div class="box-competence">
+                        <div class="element">
+                            <div class="titre-element">
+                                <h4><i class='bx bx-laptop'></i> Systèmes</h4>
+                            </div>
+                            <ul>
+                                <li>Windows</li>
+                                <li>Linux</li>
+                                <li>Windows Server</li>
+                                <li>Virtualisation</li>
+                            </ul>
+                        </div>
+
+                        <div class="element">
+                            <div class="titre-element">
+                                <h4><i class='bx bx-network-chart'></i> Réseaux</h4>
+                            </div>
+                            <ul>
+                                <li>TCP/IP</li>
+                                <li>VLAN</li>
+                                <li>Routage</li>
+                                <li>Cisco</li>
+                            </ul>
+                        </div>
+
+                        <div class="element">
+                            <div class="titre-element">
+                                <h4><i class='bx bx-headphone'></i> Support Informatique</h4>
+                            </div>
+                            <ul>
+                                <li>Diagnostic et dépannage</li>
+                                <li>Installation et configuration de postes</li>
+                                <li>Gestion des incidents</li>
+                                <li>Gestion des tickets</li>
+                            </ul>
+                        </div>
+
+                        <div class="element">
+                            <div class="titre-element">
+                                <h4><i class='bx bxs-wrench'></i> Outils</h4>
+                            </div>
+                            <ul>
+                                <li>GLPI / ISILOG</li>
+                                <li>Microsoft 365</li>
+                                <li>Intune</li>
+                                <li>Proxmox</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="objectif">
+                    <h3><i class='bx bx-task'></i>Mon objectif</h3>
+                    <p>Continuer à développer mes compétences en administration <br> sytèmes et réseaux tout en progressant dans le domaine <br> du support informatique et de la cybersécurité.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+</body>
+</html>

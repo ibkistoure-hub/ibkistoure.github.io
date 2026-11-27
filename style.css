@@ -1,0 +1,559 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+body{
+    background-image: url(img/Background.png);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color:#012628;
+    height: 100vh;
+}
+.entreprise{
+    background-image: url(img/backgroun-orange.png);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color:#012628;
+    height: 100vh;
+}
+
+h1{
+    color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 55px;
+}
+h2{
+    font-size: 20px;
+    color: white;
+}
+
+h3{
+    color:bisque;
+    font-weight: lighter;
+    font-size:13px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h4{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12px;
+    text-decoration: underline;
+}
+h6{
+    color:bisque;
+    font-weight: lighter;
+    font-size:12px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p{
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+}
+
+i{
+    color:rgb(255, 123, 0) ;
+    font-size:25px;
+}
+
+.interface{
+    max-width: 1280px;
+    margin:0 auto;
+}
+header{
+    padding:20px 4%;   
+    box-shadow: 0px 0px 5px;
+    border-radius: 20px;
+}
+header>.interface{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header a{
+    color: aliceblue;
+}
+header nav ul{
+    list-style-type: none;
+}
+header nav ul li{
+    display: inline-block;
+    padding: 15px;
+}
+header nav ul li a {
+    font-size: 15px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 600;
+}
+header nav ul li a:hover{
+    color:#12dfea;
+    font-size: 18px;
+}
+.sous-menu {
+    display: none;/*cacher mon sous-menu*/
+    position: absolute;/*aligner ma liste en bas de projet*/
+}
+.sous-menu li {
+    display: flex;
+    flex-direction: column;
+    padding: 0%;
+    padding-left: 3px;
+}
+.sous-menu li a {
+    font-size: 12px;
+}
+.sous-menu li a:hover{
+    color: #00a99d;
+    font-size: 12px;
+}
+nav li.deroulant:hover ul.sous-menu{
+    display: block;
+}
+nav ul li a.sous-menu{
+    display: flex;
+}
+
+.logo a{
+    color: antiquewhite;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+}
+button{
+    background-color:  #12dfea;
+    color: white;
+    padding: 8px 30px;
+    margin:5px;
+    border-radius: 10px;
+    border: 0;
+    font-size: 15px;
+    font-weight: 600;
+    cursor:pointer;
+    transition: .3s;
+}
+button:hover{
+    background-color:#071f2d;
+    color:#11dee9 ;
+    font-size: 18px;
+    box-shadow: 0 0 15px #11dee9;
+}
+#button-bloc{
+    all: unset;
+    display: block;
+    width: 80%;
+    margin: 20px auto;
+    padding:15px;
+    border-radius: 5px;
+    border: 1px solid #12dfea50;
+    border-left: 5px solid #12dfea50;
+    margin: 10px;
+    cursor:pointer;
+    transition: .3s;
+}
+#button-bloc:hover{
+    border: 1px solid #12dfea;
+    border-left: 5px solid #12dfea;
+}
+
+.page{
+    width: 100%;
+    height: 60vh;
+}
+
+.page .interface{
+    display: flex;
+    justify-content:stretch;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.accueil-img iframe{
+    margin-top: 20px;
+}
+
+.accueil-img img{
+    width: 250px;
+    margin-left: 100px;
+}
+
+.page .interface .text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0px 30px;
+    height:80vh;
+    width: 45%;
+}
+.competence-img img{
+    width: 400px;
+    position: relative;
+    bottom: 32px;
+}
+
+.pied{
+    text-align: center;
+    margin-top:100px;
+}
+
+/*Page profil*/
+.profil-page{
+    background-image: url(img/Background.png);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color:#012628;
+    height: 100vh;
+}
+strong{
+    font-size: 9PX;
+    font-weight: bolder;
+    color: antiquewhite;
+}
+.haut-page{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+.titre-page p{
+    color: #11dee9;
+    font-size: 12px;
+}
+
+.page h1{
+    font-size: 30px;
+}
+.titre-page h1{
+    font-size: 50px;
+}
+
+.trait{
+    width: 70px;
+    height: 4px;
+    background-color: #ff7b00;
+    margin-bottom: 10px;
+}
+.page ul{
+    color: aliceblue;
+}
+
+.page h1>span {
+    color: #12dfea;
+    font-size: 35px;
+    text-decoration: underline ;
+}
+
+.haut-apropos{
+    margin-bottom: 15px;
+}
+
+.bas-apropos{
+    background-color: #012b2d; 
+    border: 1px solid #11dee9;
+    border-radius: 5px;
+    padding: 8px;
+    
+}
+
+.img-page img{
+    background-color: #012b2d;
+    width: 110px;
+    border: 2px solid #ff7b00;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.bas-page{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    
+}
+.gauche-bas-page{
+    border: 1px solid #11dee9;
+    background-color: #012b2d;
+    border-radius: 5px;
+    width:25%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+.sujet{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.sujet i {
+    font-size: 45px;
+}
+
+.page h3{
+    font-size: 15px;
+    font-weight: 800;
+    color: #f1f1f1;
+}
+.droit-bas-page{
+    display: flex;
+    flex-direction: column;
+    width:72%;
+}
+.box{
+    border: 1px solid #11dee9;
+    background-color: #012b2d;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0px 10px 0px;
+    margin-left: 4px;
+}
+.box-competence{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.objectif{
+    width: 100%;
+    border: 1px solid #11dee9;
+    background-color: #012b2d;
+    border-radius: 5px;
+    margin: 5px;
+    height: 15vh;
+    padding: 10px;
+}
+.box-competence i{
+    color: #11dee9;
+}
+.titre h3{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.titre-element h4{
+    color: #ff7b00;
+}
+.sujet h4{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+.haut-apropos p{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.bas-apropos h2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+}
+.titre-element h4{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: -18px;
+    text-decoration: none;
+}
+.objectif h3{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 5px;
+}
+.annee{
+    color: #11dee9;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+/*Page entreprise*/
+.orange-description{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-left: 100px;
+    box-shadow: 0px 0px 3px;
+    margin-bottom: 10px;
+}
+
+.bloc-orange{
+    display: flex;
+    justify-content: space-around;
+}
+
+.presentation-orange{
+    height: auto;
+    background-color: #0e3150;
+    border-radius:10px;
+    padding: 5px;
+    padding-left: 20px;
+}
+.service-orange{
+    height: auto;
+    background-color: #0e3150;
+    border-radius:10px;
+    padding: 5px;
+}
+.service-orange a{
+    padding-left: 15px;
+}
+.mission-orange{
+    height: auto;
+    background-color: #0e3150;
+    border-radius:10px;
+    padding: 5px;
+    padding-left: 20px;
+    flex-direction: column;
+}
+.texte-organigramme{
+    padding-bottom: 8px;
+}
+.img-technique{
+    display: flex;
+    justify-content:space-evenly;
+    padding-top: 8px;
+    
+}
+.bloc-orange li{
+    font-size: 10px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 600;
+    color: aliceblue;
+    padding :2px;
+    margin-top: 5px;
+}
+
+
+
+
+/* Page Contact */
+/* Styles spécifiques à la section de contact */
+
+.contact-infos{
+    display: flex; /* Affiche les deux colonnes côte à côte */
+    justify-content: space-around; /* Espace égal entre les colonnes */
+    margin-top: 70px; /* Espace au-dessus de la section */
+}
+
+.contact-infos .colonne-gauche{
+    width: 40%; /* La colonne gauche occupe 50% de la largeur */
+    padding: 30px; /* Espace intérieur */
+    background-color: rgb(255, 123, 0); /* Couleur de fond orange */
+    border-radius: 14px; /* Coins arrondis */
+    margin-right: 50px; /* Espace entre les deux colonnes */
+    height: fit-content; /* Ajuste la hauteur au contenu */
+}
+
+.contact-infos .colonne-gauche div{
+    display: flex; /* Icône + texte alignés horizontalement */
+    align-items: center; /* Centre verticalement l’icône et le texte */
+    margin-bottom: 10px; /* Espace entre chaque ligne d’info */
+}
+
+.contact-infos .colonne-gauche div i{
+    font-size: 24px; /* Taille de l’icône */
+    margin-right: 20px; /* Espace entre l’icône et le texte */
+    color: white; /* Icône en blanc */
+}
+
+.contact-infos .colonne-gauche p{
+    font-size: 17px; /* Taille du texte */
+    color: white; /* Texte en blanc */
+}
+
+.contact-infos .colonne-droite{
+    width: 40%; /* La colonne droite occupe 50% de la largeur */
+}
+
+.contact-infos .colonne-droite input{
+    display: block; /* Chaque input sur une nouvelle ligne */
+    width: 100%; /* Input prend toute la largeur disponible */
+    margin-bottom: 10px; /* Espace entre les champs */
+    height: 47px; /* Hauteur des champs */
+    padding: 15px; /* Espace intérieur */
+    border-radius: 9px; /* Coins arrondis */
+    transition: 0.3s; /* Animation douce lors du focus */
+    border: 1px solid #f1f1f1; /* Bordure gris clair */
+    color: #212121; /* Couleur du texte */
+    font-weight: lighter; /* Texte léger */
+}
+
+.contact-infos .colonne-droite input:focus,
+.contact-infos .colonne-droite textarea:focus{
+    border-color: rgb(255, 123, 0); /* Bordure orange lors du focus */
+}
+
+.contact-infos .colonne-droite textarea{
+    border: 1px solid #f1f1f1; /* Bordure gris clair */
+    color: #212121; /* Couleur du texte */
+    border-radius: 9px; /* Coins arrondis */
+    margin-bottom: 10px; /* Espace sous la zone de texte */
+    padding: 15px; /* Espace intérieur */
+    width: 100%; /* Largeur totale */
+    transition: 0.3s; /* Animation douce */
+    resize: none; /* Empêche le redimensionnement manuel */
+}
+
+
+/*projet wamp*/
+
+body.projet-page{
+    background: #012628;
+}
+main.corps-page{
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+    text-align: left;
+}
+.titre-projet{
+    background-color: #12dfea30;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    border: 1px solid #12dfea;
+    border-radius: 15px;
+    color: #12dfea;
+    padding: 5px;
+    margin-left: 10px;
+}
+.titre-wamp{
+    font-size: 22px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.titre-wamp:hover{
+    text-decoration: underline #12dfea;
+}
+.paragraphe-projet{
+    font-size: 14px;
+    font-family: serif;
+}
+.bloc-outils{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    max-width: 550px;
+    padding: 10px;
+}
+.outils{
+    background-color: #12dfea30;
+    width: auto;
+    border: 1px solid #12dfea;
+    border-radius: 10px;
+    padding:6px;
+    margin: 4px;
+    font-size: 16px;
+}
